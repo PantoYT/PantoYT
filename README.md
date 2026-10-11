@@ -1,35 +1,36 @@
-<h1 align="center">Hi, I'm Wojciech 👋</h1>
+<h1 align="center">Panto</h1>
 
 <p align="center">
-  Programming student from Poland building practical software, offline tools,<br>
-  automation systems, and robotics projects from the ground up.
+  Programming student from Poland. I build tools I use myself, mostly without frameworks:<br>
+  desktop customization, offline utilities, small servers, and robots.
 </p>
 
-## What I'm building now
+## Now
 
-### [TubeYou](https://github.com/PantoYT/TubeYou)
+### [termwall](https://github.com/PantoYT/termwall)
 
-A YouTube-inspired platform built without a web framework. It includes video
-upload and streaming, subscriptions, comments, profiles, search, email
-verification, and an algorithmic feed.
+A live system-stats wallpaper in the style of fastfetch, for Wallpaper Engine and Lively.
+Seven layouts, 14 themes, any distro's logo or your own GIF as the logo, CRT effects, a
+different look on each monitor, one commented settings file.
 
-`PHP` · `MariaDB` · `Vanilla JavaScript` · `Docker`
+`Python` · `HTML` · `JavaScript`
 
-[Live demo](https://tubeyou-spvl.onrender.com) · [Source code](https://github.com/PantoYT/TubeYou)
+![termwall themes](https://github.com/PantoYT/termwall/raw/main/docs/themes.gif)
 
-## Selected projects
+## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [VulcanScope](https://github.com/PantoYT/VulcanScope) | Exports eduVulcan data and turns it into a standalone offline dashboard, with a C#/.NET 10 CLI | C#, .NET 10, Python, HTML |
-| [CHIP-8 Studio](https://github.com/PantoYT/chip8-studio) | Emulator, assembler, disassembler, and time-travel debugger in one offline HTML file, backed by 49 tests | JavaScript, HTML, CSS |
-| [Sorting](https://github.com/PantoYT/Sorting) | A collection of 100 sorting algorithms with automatic benchmarks and visualizations | Python |
-| [regexplode](https://github.com/PantoYT/regexplode) | A regex engine written from scratch with backtracking and Pike VM matchers, validated in 1.6 million differential comparisons | JavaScript, HTML |
-| [dropgate](https://github.com/PantoYT/dropgate) | A tokenized file drop with expiry, passwords, download limits, and burn-after-download — one stdlib-only Python file | Python, Cloudflare Tunnel |
-| [particle-life](https://github.com/PantoYT/particle-life) | An emergent particle simulation with CPU and GPU versions that run directly from `file://` | Canvas 2D, WebGL2 |
-| [gitdesk](https://github.com/PantoYT/gitdesk) | A local dashboard for tracking commits, remotes, secrets, and multiple working copies across every repository on a machine | Python |
+| [TubeYou](https://github.com/PantoYT/TubeYou) | A video platform without a web framework: upload and streaming, subscriptions, comments, search, email verification, a ranked feed | PHP, MariaDB, JavaScript, Docker |
+| [VulcanScope](https://github.com/PantoYT/VulcanScope) | Exports the eduVulcan school gradebook and turns it into an offline dashboard, with a C# CLI | C#, .NET, Python |
+| [CHIP-8 Studio](https://github.com/PantoYT/chip8-studio) | Emulator, assembler, disassembler and debugger in one offline HTML file, with 49 tests | JavaScript |
+| [dropgate](https://github.com/PantoYT/dropgate) | Token-protected file drop: expiry, passwords, download limits, burn after download; one stdlib-only Python file | Python |
+| [gitdesk](https://github.com/PantoYT/gitdesk) | One panel over every git repository on a machine: unpushed work, remotes, secrets, copies on a USB drive | Python |
+| [Espero-Bot](https://github.com/PantoYT/Espero-Bot) | A robot that teaches Esperanto, for WRO 2026 Future Innovators | Python |
+| [Sorting](https://github.com/PantoYT/Sorting) | 100 sorting algorithms with benchmarks and visualizations | Python |
+| [DiscordBots](https://github.com/PantoYT/DiscordBots) | The Discord bots my friends and I use: quotes, trivia, free games, school gradebook | Python |
 
-## Tech & tools
+## Tools
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -37,30 +38,11 @@ verification, and an algorithmic feed.
   </a>
 </p>
 
-Beyond the icons: **Java**, **SQL**, **WebGL2**, **Tkinter**, **Discord.py**,
-**Cloudflare**, **Aseprite**, **Fusion 360**, robotics, electronics, and workflow
-automation.
+Also SQL, WebGL2, Tkinter, discord.py, Cloudflare, Aseprite, Fusion 360, electronics.
 
-## GitHub activity
+## Elsewhere
 
-<p align="center">
-  <a href="https://github.com/PantoYT">
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PantoYT&theme=transparent" alt="Wojciech's GitHub activity" />
-  </a>
-  <a href="https://github.com/PantoYT?tab=repositories">
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PantoYT&theme=transparent&exclude_repos=achievements,PantoYT" alt="Most used languages in public repositories" />
-  </a>
-</p>
-
-- **775 contributions** in the last year *(September 2026)*
-- **Pull Shark ×2** · **Pair Extraordinaire ×2** · **YOLO** · **Quickdraw**
-
-## Beyond code
-
-I also build automation systems and vehicles in Scrap Mechanic. You can find
-them in my [Steam Workshop](https://steamcommunity.com/id/pantoyt/myworkshopfiles/).
-
-## Contact
-
+- [panto-dev.com](https://www.panto-dev.com)
+- [Steam Workshop](https://steamcommunity.com/id/pantoyt/myworkshopfiles/): machines and vehicles built in Scrap Mechanic
 - [YouTube @pantoyt](https://www.youtube.com/@pantoyt)
 - [halasawojciech@gmail.com](mailto:halasawojciech@gmail.com)
