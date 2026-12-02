@@ -45,4 +45,4 @@ Also SQL, WebGL2, Tkinter, discord.py, Cloudflare, Aseprite, Fusion 360, electro
 - [panto-dev.com](https://www.panto-dev.com)
 - [Steam Workshop](https://steamcommunity.com/id/pantoyt/myworkshopfiles/): machines and vehicles built in Scrap Mechanic
 - [YouTube @pantoyt](https://www.youtube.com/@pantoyt)
-- [halasawojciech@gmail.com](mailto:halasawojciech@gmail.com)
+- [contact@panto-dev.com](mailto:contact@panto-dev.com)
